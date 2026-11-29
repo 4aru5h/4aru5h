@@ -4,6 +4,7 @@ Computer engineering student at NMIMS MPSTME, Mumbai. I build languages, web sys
 
 <a href="https://4aru5h.in"><img src="https://img.shields.io/badge/4aru5h.in-portfolio-2563EB?style=flat-square" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/4aru5h"><img src="https://img.shields.io/badge/LinkedIn-4aru5h-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:root@4aru5h.in"><img src="https://img.shields.io/badge/root%404aru5h.in-email-18181B?style=flat-square" alt="Email"></a>
 
 ---
 
@@ -38,9 +39,9 @@ Security automation suite: multithreaded TCP port scanner, VirusTotal threat int
     <td width="50%" valign="top">
 
 **[4aru5h-portfolio-cms](https://github.com/4aru5h/4aru5h-portfolio-cms)**<br>
-Personal portfolio and custom CMS built with React, Node.js, Express, and PostgreSQL/SQLite. Includes a content management dashboard and an interactive terminal.<br>
+Personal portfolio and custom CMS built with React, Node.js, Express, and SQLite. Includes a content management dashboard and an interactive terminal.<br>
 <a href="https://4aru5h.in">Live Site</a><br>
-<sub>React · Node.js · Express · PostgreSQL / SQLite</sub>
+<sub>React · Node.js · Express · SQLite</sub>
 
 </td>
   </tr>
@@ -56,10 +57,10 @@ Personal portfolio and custom CMS built with React, Node.js, Express, and Postgr
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Languages & Systems** | C / C++, TypeScript, JavaScript (ESNext), Python 3, MATLAB, Java, Kotlin, PHP, Bash, SQL, HTML5 / CSS3 |
-| **Cybersecurity & DevSecOps** | Wireshark, Nessus, Kali Linux, Burp Suite, Network Protocols (TCP/IP, DNS), STRIDE Threat Modeling, Bandit & Semgrep SAST |
-| **Frameworks & Runtimes** | React, Node.js, Express, Flask, Vite, OpenGL, Win32 API, Monaco Editor API, Bootstrap |
-| **Databases & Infrastructure** | PostgreSQL, MySQL, MongoDB, Git / GitHub Actions, Linux Systems Administration, REST APIs |
-| **Specialized Concepts** | Compiler Design (Lexing, AST, Precedence Climbing), Procedural Generation, Anomaly Detection ML, RAG & LangGraph |
+| **Languages** | TypeScript, JavaScript, Python, MATLAB, C / C++, SQL, Bash, HTML5 / CSS3 |
+| **Cybersecurity & DevSecOps** | Wireshark, Nmap, Nessus, Kali Linux, Burp Suite, TCP/IP & DNS, STRIDE Threat Modeling, CodeQL, Bandit & Semgrep |
+| **Frameworks & Runtimes** | React, Node.js, Express, Flask, Vite, Monaco Editor, Web Workers |
+| **Databases & Infrastructure** | SQLite (better-sqlite3 / LibSQL), PostgreSQL, Git / GitHub Actions, Linux, REST APIs |
+| **Core Interests** | Compiler & Language Design (Lexing, AST, Precedence Climbing), Digital Signal Processing, Security Automation & ML |
 
 ---
