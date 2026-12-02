@@ -2,8 +2,6 @@
 
 Computer Engineering student at **NMIMS MPSTME, Mumbai** · Cybersecurity Executive at **GDG on Campus MPSTME**. I build software, compilers, and security tooling from first principles—then audit and attack them to see how they fail.
 
-> **Open for a 4-week hybrid winter security / AppSec / tooling sprint in Mumbai (Dec 2026 – Jan 2027).**
-
 <a href="https://4aru5h.in"><img src="https://img.shields.io/badge/4aru5h.in-portfolio-2563EB?style=flat-square" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/4aru5h"><img src="https://img.shields.io/badge/LinkedIn-4aru5h-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:iamaarushmohan@gmail.com"><img src="https://img.shields.io/badge/iamaarushmohan%40gmail.com-email-18181B?style=flat-square" alt="Email"></a>
