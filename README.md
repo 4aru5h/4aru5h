@@ -1,66 +1,35 @@
 # Aarush Sharma
 
-Computer Engineering student at **NMIMS MPSTME, Mumbai** · Cybersecurity Executive at **GDG on Campus MPSTME**. I build software, compilers, and security tooling from first principles—then audit and attack them to see how they fail.
+I'm the founder of [Carapace](https://www.carapacesystems.com) and a computer engineering student at NMIMS MPSTME, Mumbai. I build security tools in Rust that find what's wrong with a business's website, email and network, fix it with the owner's approval, and check that the fix held.
 
-<a href="https://4aru5h.in"><img src="https://img.shields.io/badge/4aru5h.in-portfolio-2563EB?style=flat-square" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/4aru5h"><img src="https://img.shields.io/badge/LinkedIn-4aru5h-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:iamaarushmohan@gmail.com"><img src="https://img.shields.io/badge/iamaarushmohan%40gmail.com-email-18181B?style=flat-square" alt="Email"></a>
+[4aru5h.in](https://4aru5h.in) · [LinkedIn](https://www.linkedin.com/in/4aru5h) · [audit@carapacesystems.com](mailto:audit@carapacesystems.com)
 
----
+<a href="https://github.com/4aru5h/caliper-lite"><img src="img/caliper-desktop.png" alt="Caliper's desktop app listing 32 findings on a demo bakery website, sorted by CVSS score, with a vulnerable WordPress plugin selected and its fix explained" width="100%"></a>
 
-### Featured Projects
+<sub>Caliper's desktop app after scanning a bakery website I made vulnerable on purpose. The command line edition is public: <a href="https://github.com/4aru5h/caliper-lite">Caliper Lite</a>.</sub>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+## Carapace
 
-**[Cybersecurity Automation & Threat Detection](https://github.com/4aru5h/Cybersecurity-Automation-And-Intelligent-Threat-Detection)**<br>
-PTES lab audit (uncovered vsftpd 2.3.4 backdoor, distcc RCE [CVSS 9.8], Heartbleed, open DNS zone transfer), multithreaded TCP recon + VirusTotal v3 enrichment, Random Forest threat detector (96.7% on 5k events), and a STRIDE-hardened Flask API (bcrypt, constant-time tokens, rate limiting, 53 tests + SAST in CI).<br>
-<sub>Python · Nmap · Nessus · Scikit-Learn · Flask · STRIDE · 53 Tests</sub>
+| | What it does | Code |
+|---|---|---|
+| **Caliper** | Audits websites, email domains, office networks and cloud setups. Scores each finding with CVSS v3.1 and explains it so the owner understands it. It only reads: no form submissions, password guesses or attack payloads. | [Public edition](https://github.com/4aru5h/caliper-lite) |
+| **Crucible** | Fixes what Caliper finds. Nothing changes until a named person approves the plan, and every change can be rolled back and is recorded in a tamper-evident ledger. | Private |
+| **Canopy** | Runs at the network edge and connects small, patient probes that look harmless one at a time. In testing. | Private |
 
-</td>
-    <td width="50%" valign="top">
+## Other work
 
-**[bolt-lang](https://github.com/4aru5h/bolt-lang)**<br>
-Dynamically typed programming language built from scratch in TypeScript—hand-written lexer, recursive descent parser, and AST tree-walking interpreter with an in-browser Monaco playground running in a step-limited Web Worker.<br>
-<a href="https://boltlang.vercel.app">Live Playground</a><br>
-<sub>TypeScript · Compilers · Monaco Editor · Web Workers · 33 Vitest Tests</sub>
+**[bolt-lang](https://github.com/4aru5h/bolt-lang)** is a small programming language with its own lexer, parser and interpreter, written in TypeScript. You can [write and run it in the browser](https://boltlang.vercel.app).
 
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+**[Penetration test and security tools](https://github.com/4aru5h/Cybersecurity-Automation-And-Intelligent-Threat-Detection)** covers an isolated lab network, audited end to end. It turned up two critical remote code execution flaws (CVSS 9.8), and each finding is written up with a fix. The repo also has the Python scanner I built and a Flask API designed against a STRIDE threat model.
 
-**[4aru5h-portfolio-cms](https://github.com/4aru5h/4aru5h-portfolio-cms)**<br>
-Personal portfolio and custom CMS built with React, Node.js, Express, and SQLite. Includes an authenticated admin dashboard and an interactive terminal.<br>
-<a href="https://4aru5h.in">Live Site</a><br>
-<sub>React · Node.js · Express · SQLite</sub>
+**[Vocal Pitch Corrector](https://github.com/4aru5h/sns-vocal-pitch-corrector)** is auto-tune in plain MATLAB, with no toolboxes. On its demo phrase it cuts the average pitch error from about 30 cents to under 3.
 
-</td>
-    <td width="50%" valign="top">
+## Also
 
-**[sns-vocal-pitch-corrector](https://github.com/4aru5h/sns-vocal-pitch-corrector)**<br>
-Toolbox-free vocal pitch correction in base MATLAB using YIN pitch tracking, Wiener noise reduction, and TD-PSOLA resynthesis. Cut mean pitch error by 91.4% (29.23 → 2.50 cents) at >7× real-time speed.<br>
-<sub>MATLAB · DSP · Signals & Systems · 38 Tests</sub>
+- Cybersecurity Executive, Google Developer Group on Campus, MPSTME
+- Tech Executive, Social Conclave, MPSTME
+- Cybersecurity and Ethical Hacking with Applied AI, iHUB DivyaSampark, IIT Roorkee (2026)
 
-</td>
-  </tr>
-</table>
-
----
-
-### Technical Competency Stack
-
-<p align="left">
-  <img src="./techstack.svg" alt="Technical Competency Stack" />
-</p>
-
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, MATLAB, C / C++, SQL, Bash, HTML5 / CSS3 |
-| **Cybersecurity & DevSecOps** | Wireshark, Nmap, Nessus, Kali Linux, Burp Suite, TCP/IP & DNS, STRIDE Threat Modeling, CodeQL, Bandit & Semgrep |
-| **Frameworks & Runtimes** | React, Node.js, Express, Flask, Vite, Monaco Editor, Web Workers |
-| **Databases & Infrastructure** | SQLite (better-sqlite3 / LibSQL), PostgreSQL, Git / GitHub Actions, Linux, REST APIs |
-| **Core Interests** | Compiler & Language Design (Lexing, AST, Precedence Climbing), Digital Signal Processing, Security Automation & ML |
-
----
+**Languages:** Rust, TypeScript, Python, C/C++, MATLAB, SQL<br>
+**Security:** Burp Suite, Wireshark, Nmap, Nessus, Kali Linux, CodeQL, Semgrep<br>
+**Web:** React, Node.js, Flask, WebGL, Cloudflare Workers
